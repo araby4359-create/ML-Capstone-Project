@@ -57,4 +57,4 @@ Open a notebook in `notebooks/` and run all cells. An internet connection is nee
 
 The full report, including the limitations of these results, is in [project_report.pdf](project_report.pdf).
 
-The slides in [presentation.pdf](presentation.pdf) were made for the previous version of the notebooks, so their numbers differ from the report.
+The defense slides are in [presentation.pdf](presentation.pdf).
